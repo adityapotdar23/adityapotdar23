@@ -129,9 +129,6 @@ I'm a **DevOps Engineer** focused on building reliable, scalable, and secure clo
 
 ### Certified Kubernetes Administrator (CKA)
 
-**Cloud Native Computing Foundation (CNCF)**
-March 2026
-
 ---
 
 # 🤝 Connect With Me
