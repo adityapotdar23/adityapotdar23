@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+%7C+Kafka;Cloud+%7C+DevSecOps+%7C+SRE+%7C+Platform+Engineering)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=DevOps+Engineer;Cloud+%7C+DevSecOps+%7C+SRE+%7C+Platform+Engineering)](https://git.io/typing-svg)
 
 <h1 align="center">Hi 👋, I'm Aditya Potdar</h1>
 
