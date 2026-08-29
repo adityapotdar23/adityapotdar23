@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi 👋, I'm Aditya Potdar</h1>
 
-<h3 align="center">SDE I - DevOps | Cloud Infrastructure | Kubernetes | SRE</h3>
+<h3 align="center">DevOps | Cloud Infrastructure | Kubernetes | SRE</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/aditya-n-potdar/">
