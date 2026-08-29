@@ -1,76 +1,170 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Hey+Folks;I'm+Aditya+Potdar)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=DevOps+Engineer;AWS+%7C+Kubernetes+%7C+Terraform+%7C+Kafka;Cloud+%7C+DevSecOps+%7C+SRE+%7C+Platform+Engineering)](https://git.io/typing-svg)
+
 <h1 align="center">Hi 👋, I'm Aditya Potdar</h1>
-<h3 align="center">Tech Savvy</h3>
 
-- 📫 How to reach me **adityapotdar20@gmail.com**
+<h3 align="center">SDE I - DevOps | Cloud Infrastructure | Kubernetes | SRE</h3>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left"> 
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-n-potdar/">
+    <img src="https://img.shields.io/badge/LinkedIn-Aditya%20Potdar-blue?style=flat&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:adityapotdar20@gmail.com">
+    <img src="https://img.shields.io/badge/Email-adityapotdar20%40gmail.com-red?style=flat&logo=gmail" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a **DevOps Engineer** focused on building reliable, scalable, and secure cloud-native infrastructure.
+
+---
+
+# 🛠️ Tech Stack
+
+## ☁️ Cloud & Infrastructure — AWS
+
 <p>
-<a href="www.linkedin.com/in/aditya-n-potdar" target="blank">
-<img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/aditya-n-potdar" height="30" width="40" /></a>
-<a href="https://kaggle.com/https://www.kaggle.com/adityapotdar23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="https://www.kaggle.com/adityapotdar23" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/https://www.codechef.com/users/adityap23" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="https://www.codechef.com/users/adityap23" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/adityap23/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/adityap23/" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/adityapotdar20?hr_r=1" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/HackerRank_Icon-1000px.png/800px-HackerRank_Icon-1000px.png" alt="https://leetcode.com/adityap23/" height="30" width="30" /></a>
+  <a href="https://aws.amazon.com/vpc/">
+    <img src="https://img.icons8.com/color/48/000000/amazon-web-services.png" alt="AWS" width="45" height="45"/>
+  </a>
 </p>
-<br> 
 
-<h3 align="left">Languages and Tools:</h3>
+---
+
+## ☸️ Containers, Kubernetes & Service Networking
+
 <p>
-    <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
-    <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> 
-    <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-    <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> 
-    <a href="https://www.scala-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scala/scala-original.svg" alt="scala" width="40" height="40"/> </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> 
-        <a href="https://www.w3schools.com/html/" target="_blank" rel="noreferrer"> <img src="https://cdn.iconscout.com/icon/free/png-256/html-59-225995.png?f=avif&w=128" alt="react" width="40" height="40"/> </a>
-    <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-    <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-    <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-    <a href="https://p5js.org/" target="_blank" rel="noreferrer"> <img src="https://p5js.org/assets/img/p5js.svg" alt="p5.js" width="40" height="40"/> </a>  
-    <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Apache Kafka" width="40" height="40"/> </a>
-    <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="Apache Hadoop" width="40" height="40"/> </a>
-    <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> 
-    <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> 
-    <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> 
-    <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> 
-    <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> 
-    <a href="https://ml5js.org/" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/10605821/41332516-2ee26714-6eac-11e8-83e4-a40b8761e764.png" alt="ml5.js" width="100" height="40"/> </a> 
-    <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"></a>
-    <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> 
-    <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> 
-    <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> 
-    <a href="https://www.tableau.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.iconscout.com/icon/free/png-256/tableau-5376637-4489897.png?f=avif&w=128" alt="tableau" width="40" height="40"/> </a> 
-    <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.iconscout.com/icon/free/png-512/power-bi-3244521-2701891.png?f=avif&w=256" alt="powerbi" width="40" height="40"/> </a> 
-    <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> 
-    <a href="https://streamlit.io/" target="_blank" rel="noreferrer"> <img src="https://yt3.googleusercontent.com/ytc/AL5GRJVms8xNl0jy68ag-I2eITXSEUY-UsRC0YSflF3d-w=s900-c-k-c0x00ffffff-no-rj" alt="streamlit" width="40" height="40"/> </a> 
-    <a href="https://spark.apache.org/docs/latest/api/python/#" target="_blank" rel="noreferrer"> <img src="https://cdn.icon-icons.com/icons2/2699/PNG/512/apache_spark_logo_icon_170561.png" alt="pyspark" width="40" height="40"/> </a> 
-    <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> 
-    <a href="https://wordpress.com/" target="_blank" rel="noreferrer"> <img src="https://cdn-icons-png.flaticon.com/128/174/174881.png" alt="wordpress" width="40" height="40"/> </a> 
-    <a href="https://bubble.io/" target="_blank" rel="noreferrer"> <img src="https://avatars.githubusercontent.com/u/12685541?s=280&v=4" alt="bubble" width="40" height="40"/> </a> 
-    <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/?size=512&id=33039&format=png" alt="Amazon Cloud" width="40" height="40"/> </a> 
-    <a href="https://cloud.google.com/" target="_blank" rel="noreferrer"> <img src="https://img.icons8.com/?size=512&id=WHRLQdbEXQ16&format=png" alt="Google Cloud Platform" width="40" height="40"/> </a> 
-    <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> 
-    <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-    <a href="https://openai.com/blog/chatgpt" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/ChatGPT_logo.svg/180px-ChatGPT_logo.svg.png" alt="chatgpt" width="40" height="40"/> </a>
+  <a href="https://www.docker.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="45" height="45"/>
+  </a>
+  <a href="https://kubernetes.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" width="45" height="45"/>
+  </a>
+  <a href="https://helm.sh/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/helm/helm-original.svg" alt="Helm" width="45" height="45"/>
+  </a>
 </p>
-     
+
+---
+
+## 🏗️ DevOps, CI/CD, DevSecOps & IaC
+
+<p>
+  <a href="https://www.terraform.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="Terraform" width="45" height="45"/>
+  </a>
+  <a href="https://www.jenkins.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="45" height="45"/>
+  </a>
+  <a href="https://gitlab.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/gitlab/gitlab-original.svg" alt="GitLab" width="45" height="45"/>
+  </a>
+  <a href="https://www.sonarsource.com/products/sonarqube/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" alt="SonarQube" width="45" height="45"/>
+  </a>
 </p>
-<p align="left"> 
-</p> 
 
-## Quick Overview 📝
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=adityapotdar23" alt="adityapotdar23" /></a> </p>
+## 📊 Observability & SRE
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=adityapotdar23)](https://git.io/streak-stats)
+<p>
+  <a href="https://prometheus.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="45" height="45"/>
+  </a>
+  <a href="https://grafana.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/grafana/grafana-original.svg" alt="Grafana" width="45" height="45"/>
+  </a>
+  <a href="https://www.elastic.co/elastic-stack/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/elasticsearch/elasticsearch-original.svg" alt="Elasticsearch" width="45" height="45"/>
+  </a>
+  <a href="https://opentelemetry.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opentelemetry/opentelemetry-original.svg" alt="OpenTelemetry" width="45" height="45"/>
+  </a>
+</p>
 
-<a href="https://github.com/adityapotdar23/github-readme-stats">
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=adityapotdar23&show_icons=true&locale=en" alt="adityapotdar23" /></p>
- 
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=adityapotdar23&layout=compact&theme=radical" />
-</a>
+## 🔄 Data, Messaging, Databases & Caching
 
-###
+<p>
+  <a href="https://kafka.apache.org/">
+    <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="Apache Kafka" width="45" height="45"/>
+  </a>
+  <a href="https://www.postgresql.org/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="45" height="45"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/>
+  </a>
+  <a href="https://redis.io/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="45" height="45"/>
+  </a>
+</p>
+
+---
+
+## 💻 Programming, Version Control & Operating Systems
+
+<p>
+  <a href="https://www.python.org/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="45" height="45"/>
+  </a>
+  <a href="https://github.com/">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="45" height="45"/>
+  </a>
+  <a href="https://www.microsoft.com/en-us/powershell">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/powershell/powershell-original.svg" alt="PowerShell" width="45" height="45"/>
+  </a>
+</p>
+
+---
+
+# 📜 Certifications
+
+### Certified Kubernetes Administrator (CKA)
+
+**Cloud Native Computing Foundation (CNCF)**
+March 2026
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adityapotdar23&show_icons=true&theme=tokyonight&hide_border=true" alt="Aditya's GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adityapotdar23&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityapotdar23&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=adityapotdar23&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="GitHub Trophies"/>
+</p>
+
+---
+
+# 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/aditya-n-potdar/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
+  </a>
+  <a href="mailto:adityapotdar20@gmail.com">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/google/google-original.svg" alt="Email" height="30" width="40"/>
+  </a>
+</p>
