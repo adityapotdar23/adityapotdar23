@@ -127,6 +127,7 @@ I'm a **DevOps Engineer** focused on building reliable, scalable, and secure clo
 
 # 📜 Certifications
 
+### AWS Certified Solutions Architect - Associate
 ### Certified Kubernetes Administrator (CKA)
 
 ---
